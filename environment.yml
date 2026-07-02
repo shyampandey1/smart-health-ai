@@ -1,0 +1,21 @@
+name: smart-health-ai
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - fastapi
+  - uvicorn
+  - pydantic
+  - pandas
+  - numpy
+  - prophet
+  - ortools
+  - sqlalchemy
+  - psycopg2
+  - asyncpg
+  - redis-py
+  - celery
+  - pip:
+    - twilio
